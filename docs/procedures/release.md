@@ -5,9 +5,9 @@ description: "How work reaches users, and how to undo it."
 kind: rule
 iso_kind: normative
 iso_27001: "A.8.32"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Release
@@ -23,11 +23,18 @@ Releasing to users is always at the "ask first" level.
 
 1. **Check it is ready.** Every ticket in it is closed with evidence, and no open risk says it must
    be done before this release.
-2. **Write the notes** as a draft GitHub Release: what changed, and which features are sketches.
-3. **Say how to undo it:** TODO: the steps, and who can do them. Try them once before the first
-   release.
+2. **Write the notes** as a draft GitHub Release: what changed, and which Minecraft
+   versions it works with. Attach the mod file. Releases here are immutable: once published, the
+   file and tag can't change, so try that exact file in a test world while it is a draft.
+3. **Say how to undo it.** A published file is never replaced, and removing it from a site doesn't
+   remove it from anyone's game. So the product owner marks the bad version, or hides it, on every
+   site and says what is wrong. Then a fix goes out under a new version number. Removing the mod can
+   delete its blocks and what is in them, so the notes tell players to back up their world first.
+   Practise these steps once before the first release.
 4. **Get approval** from the person in the [role table](../framework/roles.md#who-decides), as a
    comment on the release ticket.
-5. **Release:** TODO: the steps.
-6. **Check that it works** for users: TODO: what to look at, and for how long. If it doesn't, undo it
-   and follow [incidents](incidents.md).
+5. **Release.** The product owner publishes the draft on GitHub, then the same file on Modrinth and
+   CurseForge. An agent never presses publish.
+6. **Check that it works** for users: download the file from each site and load it in a test world,
+   on plain Fabric and with Lithium. Watch for problem reports for a week. If it doesn't work, undo
+   it and follow [incidents](incidents.md).

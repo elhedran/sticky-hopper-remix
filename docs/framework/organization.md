@@ -5,9 +5,9 @@ description: "Which rules come from above this product, and who to ask there."
 kind: rule
 iso_kind: normative
 iso_27001: "4.1, 5.2"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Organization links
@@ -26,14 +26,14 @@ These outrank every document in this repository. Link to them; don't copy them.
 
 | Policy | Where it is | What it affects here | If an agent can't read it, ask |
 | --- | --- | --- | --- |
-| TODO, or "None" | TODO | TODO | TODO: an id from roles.md |
+| None | | | |
 
 ## Who to ask above us
 
 | About | Person |
 | --- | --- |
-| A risk beyond the accountable leader's authority | TODO, or "None" |
-| A question or a clash with another product | TODO, or "None" |
+| A risk beyond the accountable leader's authority | None |
+| A question or a clash with another product | None |
 
 Keep the issue for the risk or question open in this repository. When the answer comes back, write it
 there with who gave it and when, and update the file it affects.

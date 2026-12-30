@@ -5,9 +5,9 @@ description: "How leaders look at the whole picture, and what comes out of it."
 kind: rule
 iso_kind: normative
 iso_27001: "9.3"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Leader review
@@ -19,7 +19,7 @@ stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
 **Easy to get wrong:** Discussing everything and changing nothing.\
 **Goes with:** [Controls list](../framework/controls.md), [risk list](../records/risks/index.md).
 
-The accountable leader runs it every TODO: how often, such as three months. Open an issue called
+The accountable leader runs it every three months, and before the first release. Open an issue called
 "Leader review" with the date, copy in this list, and work through it:
 
 - [ ] **Direction:** do the [principles](../policy/principles.md) still hold?

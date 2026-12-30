@@ -5,9 +5,9 @@ description: "Which repositories belong to this product, and who can reach each 
 kind: rule
 iso_kind: normative
 iso_27001: "A.5.9, A.5.15"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Repositories and access
@@ -23,8 +23,10 @@ or someone's access changes.\
 
 | Repository | What it holds | Owner | Who can read it | Who can change it |
 | --- | --- | --- | --- | --- |
-| This one | Rules, roles, requirements, risks, decisions, outcomes, slices and questions | TODO | TODO | TODO |
-| TODO: a code repository | Code, its own conventions, tasks, pull requests, tests and evidence | TODO | TODO | TODO |
+| This one | Everything: rules, records, issues, and the mod's code, tests and evidence | `human:elhedran` | Anyone. It is public | `human:elhedran`, and Claude acting for them |
+
+Rules and code share this repository because one person works on it. Split them when a second code
+repository appears, or when someone should see one but not the other.
 
 ## External teams
 

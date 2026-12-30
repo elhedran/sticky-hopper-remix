@@ -5,9 +5,9 @@ description: "How much freedom an agent has, how to ask, and who can accept a ri
 kind: rule
 iso_kind: normative
 iso_27001: "6.1.2"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Risk levels
@@ -22,10 +22,11 @@ a question.\
 
 | Level | What an agent does | Work at this level |
 | --- | --- | --- |
-| Low | **Go ahead** | Easy to undo and seen only by the team. TODO: confirm. For example: drafts, tests, changes on a branch |
-| Medium | **Tell someone**, then go ahead | Affects others, but can be undone. TODO: confirm. For example: a new dependency, a change to a contract |
-| High | **Ask first**, and wait for the answer | Hard to undo, or could harm people. TODO: confirm. For example: deleting data, using personal data, spending money, giving access, releasing to customers |
+| Low | **Go ahead** | Easy to undo, and doesn't reach players. For example: drafts, tests, changes on a branch |
+| Medium | **Tell someone**, then go ahead | Affects others, but can be undone. For example: a new build or test dependency, a new mixin into Minecraft's own code |
+| High | **Ask first**, and wait for the answer | Hard to undo, or could harm players. For example: publishing a release, anything that could lose items or damage a world, another mod that players must install, reusing someone else's code, spending money, changing access or repository settings |
 
+- Merging always needs approval first, whatever the level.
 - "Tell someone" means a comment on the ticket or its pull request.
 - If you can't choose between two levels, use the higher one and propose a clearer line here.
 - Risks in the [risk list](../records/risks/index.md) use the same three levels.
@@ -38,7 +39,7 @@ a question.\
 2. Assign it to the person the [role table](roles.md#who-decides) names, and mark the ticket it
    blocks as blocked.
 3. Work on something else. **Silence is never a yes.**
-4. If there is no answer after TODO: how long, such as two working days, assign their deputy too.
+4. There is no deputy, so an unanswered question waits.
 5. When it is answered, put the answer in the file it affects, then close the issue. If it affects no
    file, the closing comment is the answer.
 
@@ -51,9 +52,9 @@ accepts it, never an agent.
 
 | Level | Who decides the response | Who can accept it |
 | --- | --- | --- |
-| Low | Tech lead | TODO: confirm. Tech lead |
-| Medium | Risk owner | TODO: confirm. Risk owner |
-| High | Risk owner | TODO: confirm. Accountable leader |
+| Low | Tech lead | Tech lead |
+| Medium | Risk owner | Risk owner |
+| High | Risk owner | Accountable leader |
 
 If a risk is beyond the accountable leader's authority, it goes to the person named in
 [organization links](organization.md).

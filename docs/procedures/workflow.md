@@ -5,9 +5,9 @@ description: "How a ticket gets from ready to finished, with several people and 
 kind: rule
 iso_kind: normative
 iso_27001: "A.5.37, 8.1"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Workflow
@@ -23,7 +23,7 @@ get in each other's way.\
 
 ## Planning depth
 
-This product uses TODO: explore, shape or deliver. Its usual appetite is TODO: such as solid.
+This product uses **shape**. Its usual appetite is **solid**.
 
 | Depth | Use it when | Before building |
 | --- | --- | --- |
@@ -47,7 +47,8 @@ The depth is the usual amount. It never removes a requirement the ticket rules a
    link to proof that it is met.
 7. **Check.** Mark the pull request ready. A reviewer who didn't build it compares the work with
    what was asked, then approves it or says what is missing.
-8. **Merge.** TODO: who merges, such as the builder once it is approved. Closing words such as
+8. **Merge.** Claude merges once the reviewer has approved the pull request and told Claude to
+   merge it, in the session. A change made after approval needs approval again. Closing words such as
    `Closes #42` close the ticket. Delete the branch.
 
 Code can be drafted while a decision it relies on is waiting. It doesn't merge until that decision
@@ -59,7 +60,7 @@ code that relies on it.
 Before you stop with work unfinished, push the branch and comment on the ticket: what is done, what
 is left, and what is in the way. If someone else should take it, remove yourself.
 
-A claim is stale after TODO: how long, such as two working days, with no commit or comment. Anyone
+A claim is stale after two working days with no commit or comment. Anyone
 can then ask. If there is no answer the next working day, the tech lead releases it.
 
 ## If a requirement changes

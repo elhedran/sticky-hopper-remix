@@ -5,9 +5,9 @@ description: "Where to look to see how the work is going, without asking anyone.
 kind: rule
 iso_kind: normative
 iso_27001: "9.1"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # See progress
@@ -38,4 +38,4 @@ change the view.
 
 | Who | What they need to see | Where |
 | --- | --- | --- |
-| TODO: such as leaders | TODO: such as outcomes and dates | TODO: a saved view, or how they see it without GitHub |
+| `human:elhedran` | What is ready, under way and waiting for an answer | The Project's board, and open `question` issues |

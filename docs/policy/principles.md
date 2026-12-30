@@ -5,9 +5,9 @@ description: "What the team commits to, and why."
 kind: rule
 iso_kind: normative
 iso_27001: "5.2, A.8.27"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Principles
@@ -21,15 +21,14 @@ stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
 
 ## Direction
 
-TODO: two or three sentences. What is this work for, who does it help, and what would make it
-a success?
+Sticky Hopper Remix is a Fabric mod for Minecraft players who want an organised base without expert
+redstone or constant upkeep. It adds a hopper, then a hopper minecart, that never lets automation
+take the last item from a slot. It succeeds if it feels like it belongs in vanilla, and works the
+same with or without Lithium.
 
-**Keystone features**, worth polishing: TODO: one to three, or "None yet".
+**Keystone features**, worth polishing: None yet.
 
 ## Principles
-
-TODO: keep, change or replace these. Aim for 5 to 10. Each one must settle a real trade-off:
-someone sensible could have chosen the other side.
 
 1. **Small over complete.** We build what the requirement asks for, even when more would be
    easy, because everything we build has to be understood and maintained.
@@ -41,3 +40,5 @@ someone sensible could have chosen the other side.
    because we will get some choices wrong.
 5. **Written over remembered.** We write down what the next person or agent needs, even when
    telling someone is quicker, because agents start each session without our memory.
+6. **One simple rule over special cases.** We let the rule play out, even when an exception would be
+   handy, because it should feel like vanilla and leave players to work out the uses.

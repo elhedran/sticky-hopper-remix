@@ -5,9 +5,9 @@ description: "What to do when something is broken, leaked or exposed."
 kind: rule
 iso_kind: normative
 iso_27001: "A.5.24, A.5.26"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Incidents
@@ -21,14 +21,17 @@ stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
 
 An incident is anything that harms users, exposes data or a secret, or stops the product working.
 
-1. **Tell someone now:** TODO: who, how, and their deputy. Don't wait until you are sure.
+1. **Tell someone now:** `human:elhedran`, in the session if there is one, or by mentioning
+   `@elhedran` on the issue in step 2. There is no deputy. Don't wait until you are sure.
 2. **Open an issue** with the **Incident** form. Leave out secrets, personal data and how to repeat
    an attack.
-3. **Stop the harm.** Undo the [release](release.md) or switch the feature off. The person leading the
+3. **Stop the harm.** Mark the bad version on every site, as in [release](release.md). If it loses
+   items or damages worlds, the fix comes before all other work. The person leading the
    incident can approve this on the spot; write down who and when.
 4. **If a secret leaked,** cancel it and make a new one first. Deleting it from a file or from history
    isn't enough.
-5. **If personal data may be exposed,** tell TODO: who, straight away. There may be a legal deadline.
+5. **If personal data may be exposed,** tell `human:elhedran` straight away. The mod
+   collects none, so this should never happen. There may be a legal deadline.
 6. **Fix it** with a ticket and a pull request, even if the review happens afterwards.
 7. **Close it** when users are safe, the cause is written in the issue, and it is labelled
    `went-wrong`.

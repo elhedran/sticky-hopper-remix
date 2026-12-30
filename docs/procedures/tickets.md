@@ -5,9 +5,9 @@ description: "How work starts, how finished it should be, and when it needs a re
 kind: rule
 iso_kind: normative
 iso_27001: "8.1"
-owner: "TODO: an id from roles.md"
+owner: "human:elhedran"
 status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+stale_after: "2027-06-30T00:00:00Z"
 ---
 
 # Tickets
@@ -54,11 +54,9 @@ The goal says how much to build. Appetite says how finished it is.
 - At the stop point, stop. Further ideas become new tickets.
 - Each ticket has exactly one `appetite:` label.
 
-### Sketches that reach users
+### Sketches are never published
 
-- It is marked as a sketch in the product and in the release notes.
-- It can't lose or expose real data, or break solid features.
-- It can be switched off. TODO: confirm. A small project may drop this one.
+- A sketch stays in test builds. It never goes in a release.
 - It has a review date, when the product owner decides to build it properly, keep it or remove it.
   Building it properly is a new ticket.
 
