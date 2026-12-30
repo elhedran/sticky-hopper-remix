@@ -10,6 +10,7 @@ status: stable
 stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
+  - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 17}
 ---
 
 # Role and approval table
@@ -59,7 +60,7 @@ roles. A deputy decides when that person is away, or when their own agent did th
 | How to respond to a risk, and accepting one | Risk owner | Whoever the [risk limits](risk-levels.md#risk-limits) name |
 | Releasing to users | Tech lead | Product owner |
 | Tools and access for people and agents | Tech lead | Accountable leader |
-| Whether work meets its requirement | Reviewer | Reviewer |
+| Whether work meets its requirement | Reviewer, or the checks for [code alone](../procedures/workflow.md#who-checks-what) | Reviewer, or the product owner at the release for code alone |
 | Anything beyond the team's authority | Accountable leader | The person named in [organization links](organization.md) |
 
 ## Rules
@@ -70,6 +71,8 @@ roles. A deputy decides when that person is away, or when their own agent did th
   their deputy or another human in this table approves it.
 - Work done by someone's agent counts as asked for by that person, not written by them. They can
   approve it, unless GitHub blocks them. Then their deputy does.
+- Code that merges on evidence isn't approved by its builder. The checks let it in, and the product
+  owner approves it at the release.
 - Two sessions of the same agent count as the same team member.
 
 With only one human on the team, let an agent draft the rules and the human approve them.

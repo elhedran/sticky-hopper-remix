@@ -30,9 +30,10 @@ These are binding.
 
 # Acceptance criteria
 
-Each one is something another person or agent can check.
+Each one is something another person or agent can check. Number them, so tests can name them. Never
+reuse a number.
 
-- TODO
+- **AC-1:** TODO
 
 # Rules and risks
 

@@ -10,6 +10,7 @@ status: stable
 stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
+  - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 17}
 ---
 
 # Risk levels
@@ -28,7 +29,8 @@ a question.\
 | Medium | **Tell someone**, then go ahead | Affects others, but can be undone. For example: a new build or test dependency, a new mixin into Minecraft's own code |
 | High | **Ask first**, and wait for the answer | Hard to undo, or could harm players. For example: publishing a release, anything that could lose items or damage a world, another mod that players must install, reusing someone else's code, spending money, changing access or repository settings |
 
-- Merging always needs approval first, whatever the level.
+- [Who checks what](../procedures/workflow.md#who-checks-what) says when a merge needs a person. High
+  always does.
 - "Tell someone" means a comment on the ticket or its pull request.
 - If you can't choose between two levels, use the higher one and propose a clearer line here.
 - Risks in the [risk list](../records/risks/index.md) use the same three levels.
