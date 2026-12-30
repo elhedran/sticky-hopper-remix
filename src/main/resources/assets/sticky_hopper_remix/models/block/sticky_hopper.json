@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/hopper",
+	"textures": {
+		"top": "minecraft:block/lime_terracotta"
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "redstone",
+	"key": {
+		"S": "minecraft:slime_ball",
+		"H": "minecraft:hopper"
+	},
+	"pattern": [
+		"S",
+		"H"
+	],
+	"result": {
+		"id": "sticky_hopper_remix:sticky_hopper"
+	}
+}
