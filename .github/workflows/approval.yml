@@ -3,12 +3,14 @@
 name: Approval
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited]
   pull_request_review:
     types: [submitted, dismissed]
 permissions:
   contents: read
   pull-requests: read
   issues: read
+  actions: read
 jobs:
   approval:
     name: Approval
