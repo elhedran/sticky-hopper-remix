@@ -10,6 +10,7 @@ status: stable
 stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
+  - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 0}
 ---
 
 # Workflow
@@ -47,15 +48,36 @@ The depth is the usual amount. It never removes a requirement the ticket rules a
 5. **Build** only what the ticket asks for. Useful extras become new tickets.
 6. **Show the evidence.** In the pull request, take each "done when" or acceptance criterion and
    link to proof that it is met.
-7. **Check.** Mark the pull request ready. A reviewer who didn't build it compares the work with
-   what was asked, then approves it or says what is missing.
-8. **Merge.** Claude merges once the reviewer has approved the pull request and told Claude to
-   merge it, in the session. A change made after approval needs approval again. Closing words such as
-   `Closes #42` close the ticket. Delete the branch.
+7. **Check.** Mark the pull request ready. [Who checks what](#who-checks-what) says whether a person
+   or the evidence decides.
+8. **Merge.** With evidence, it merges itself once every required check passes. With a person, Claude
+   merges once they have approved it, and either told Claude to merge it or asked for auto-merge. A
+   change made after approval needs approval again. Closing words such as `Closes #42` close the
+   ticket. Delete the branch.
 
 Code can be drafted while a decision it relies on is waiting. It doesn't merge until that decision
 is approved in this repository. Never put a decision, risk or rule in the same pull request as the
 code that relies on it.
+
+## Who checks what
+
+If a pull request fits more than one row, a person checks it.
+
+| What it changes | What lets it merge |
+| --- | --- |
+| Only code, its tests, its build files or placeholder art | **Evidence:** the *Tests* and *Evidence* checks pass |
+| Any document: `docs/`, the README or the index | **A person:** the approver in the [role table](../framework/roles.md#who-decides) |
+| Final art | **A person:** the product owner |
+| The checks themselves, in `.github` | **A person:** the tech lead |
+| Anything at the high [risk level](../framework/risk-levels.md) | **A person:** whoever answers the "ask first" question |
+
+- **Tests** builds the mod and runs its tests in the game, on plain Fabric and again with Lithium.
+- **Evidence** passes when the pull request names its ticket, and every acceptance criterion it claims
+  has a test that names it, ran and passed.
+- If no test can prove a criterion, such as how something looks, the pull request says so. A person
+  checks it at the [release](release.md).
+- If a pull request changes or removes a test that already exists, it says which one and why.
+- Until both checks are required on `main`, a person approves code too.
 
 ## Hand over
 

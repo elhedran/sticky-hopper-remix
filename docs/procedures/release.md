@@ -10,6 +10,7 @@ status: stable
 stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
+  - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 0}
 ---
 
 # Release
@@ -24,7 +25,11 @@ verified:
 Releasing to users is always at the "ask first" level.
 
 1. **Check it is ready.** Every ticket in it is closed with evidence, and no open risk says it must
-   be done before this release.
+   be done before this release. Code merges on test evidence, so this is where a person checks it.
+   Claude lists, on the release ticket, for the product owner:
+   - what merged since the last release without a person's approval
+   - every test that was changed or removed, and why
+   - every acceptance criterion that no test could prove
 2. **Write the notes** as a draft GitHub Release: what changed, and which Minecraft
    versions it works with. Attach the mod file. Releases here are immutable: once published, the
    file and tag can't change, so try that exact file in a test world while it is a draft.
