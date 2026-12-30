@@ -1,0 +1,6 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "sticky_hopper_remix:block/sticky_hopper"
+	}
+}

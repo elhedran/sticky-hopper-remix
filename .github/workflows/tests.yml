@@ -40,6 +40,12 @@ jobs:
         with:
           name: ${{ matrix.report }}
           path: build/gametest-report.xml
+      # Single player, in the real game. Its virtual screen only offers the window Minecraft wants through EGL.
+      - run: sudo apt-get update -q && sudo apt-get install -y -q xvfb libegl1 libgl1-mesa-dri
+      - run: xvfb-run -a -s "-screen 0 1280x1024x24" ./gradlew runClientGameTest ${{ matrix.args }}
+        timeout-minutes: 10
+        env:
+          SDL_VIDEO_FORCE_EGL: "1"
   tests:
     # One name to require on main, whatever the runs above are called.
     name: Tests

@@ -24,7 +24,7 @@ fabricApi {
 		createSourceSet = true
 		modId = 'sticky_hopper_remix_test'
 		enableGameTests = true
-		enableClientGameTests = false
+		enableClientGameTests = true
 	}
 }
 
