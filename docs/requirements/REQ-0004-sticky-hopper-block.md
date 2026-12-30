@@ -23,7 +23,8 @@ minecart below. In every other way it is a normal hopper.
 
 # Non-goals
 
-- No sticky hopper minecart. It gets its own requirement. Other sticky blocks are parked.
+- No sticky hopper minecart. Hopper minecarts never push items, so the rule would do nothing there,
+  and a different rule would make "sticky" mean two things. Other sticky blocks are parked.
 - No Paper version, and no Minecraft version other than the one below.
 - It doesn't stop anything else from taking the last item. The rule is only about what it pushes.
 - No special handling for unstackable items, and no limit of one slot for each item.
