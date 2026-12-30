@@ -13,8 +13,8 @@ stale_after: "2027-06-30T00:00:00Z"
 # Sticky Hopper Remix
 
 A Fabric mod for Minecraft Java that adds one block, the sticky hopper. It works like a normal
-hopper, except that automation can never take the last item from a slot. Players still can, with
-normal clicks. A sticky hopper minecart that follows the same rule comes second.
+hopper, except that it never pushes out the last item in a slot. Anything else can still take that
+item, such as a player or a hopper below.
 
 **Where it is up to:** planning. There is no code and nothing to download yet.
 

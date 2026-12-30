@@ -10,6 +10,7 @@ status: stable
 stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
+  - {by: "human:elhedran", at: 2026-12-30T14:44:00Z, pr: 20}
 ---
 
 # Principles
@@ -24,9 +25,9 @@ verified:
 ## Direction
 
 Sticky Hopper Remix is a Fabric mod for Minecraft players who want an organised base without expert
-redstone or constant upkeep. It adds a hopper, then a hopper minecart, that never lets automation
-take the last item from a slot. It succeeds if it feels like it belongs in vanilla, and works the
-same with or without Lithium.
+redstone or constant upkeep. It adds one block, a hopper that never pushes out the last item in a
+slot. It succeeds if it feels like it belongs in vanilla, and works the same with or without
+Lithium.
 
 **Keystone features**, worth polishing: None yet.
 
