@@ -6,7 +6,3 @@ says what happens next.
 
 To list them, open this folder or run `node .github/scripts/records.mjs`. Open `risk` issues show
 the same risks in GitHub.
-
-## Example
-
-- [R-0000 Example (invented): Uploaded files aren't scanned for viruses](EXAMPLE.md): A member of staff could upload an infected file and a colleague could open it.

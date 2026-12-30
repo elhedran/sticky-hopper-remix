@@ -26,4 +26,4 @@ present tense. If a decision created the rule, link to it.
 
 | Rule | Came from |
 | --- | --- |
-| *Invented example:* uploaded files are deleted 30 days after upload | [D-0000](../records/decisions/EXAMPLE.md) |
+| None yet | |
