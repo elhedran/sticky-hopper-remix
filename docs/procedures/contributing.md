@@ -5,9 +5,11 @@ description: "How people and AI agents work here, by role."
 kind: rule
 iso_kind: normative
 iso_27001: "none"
-owner: "TODO: an id from roles.md"
-status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+owner: "human:elhedran"
+status: stable
+stale_after: "2027-06-30T00:00:00Z"
+verified:
+  - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
 ---
 
 # How to contribute

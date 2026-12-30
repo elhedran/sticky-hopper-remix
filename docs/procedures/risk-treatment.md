@@ -5,9 +5,11 @@ description: "How to decide what to do about a risk."
 kind: rule
 iso_kind: normative
 iso_27001: "6.1.3"
-owner: "TODO: an id from roles.md"
-status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+owner: "human:elhedran"
+status: stable
+stale_after: "2027-06-30T00:00:00Z"
+verified:
+  - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
 ---
 
 # Risk treatment process
@@ -27,7 +29,7 @@ stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
    It takes the issue's number.
 2. **Carry on.** Finding a risk doesn't stop the work, unless its
    [level](../framework/risk-levels.md) says to ask first.
-3. **Decide.** The tech lead sorts new risks every TODO: how often, such as week, and names an owner
+3. **Decide.** The tech lead sorts new risks every week while work is active, and names an owner
    for each. The owner confirms the level and picks one of the four responses below, within the
    [risk limits](../framework/risk-levels.md#risk-limits). The owner is always a human.
    The work that follows can go to a human or an agent.

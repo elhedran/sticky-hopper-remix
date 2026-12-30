@@ -5,9 +5,11 @@ description: "Who is on the team, what each role does, and who approves what."
 kind: rule
 iso_kind: normative
 iso_27001: "5.3, A.5.2"
-owner: "TODO: an id from roles.md"
-status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+owner: "human:elhedran"
+status: stable
+stale_after: "2027-06-30T00:00:00Z"
+verified:
+  - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
 ---
 
 # Role and approval table
@@ -27,11 +29,11 @@ roles. A deputy decides when that person is away, or when their own agent did th
 
 | Role | Who | Human or AI | Id | GitHub account | Deputy |
 | --- | --- | --- | --- | --- | --- |
-| Accountable leader | TODO | Human | TODO: `human:name` | TODO: `@account` | TODO: an id |
-| Product owner | TODO | Human | TODO: `human:name` | TODO: `@account` | TODO: an id |
-| Tech lead | TODO | Human | TODO: `human:name` | TODO: `@account` | TODO: an id |
-| Builder | TODO | TODO: Human or AI | TODO: `human:name` or `agent-name/version` | TODO: `@account`, or whose account the agent uses | |
-| Reviewer | TODO | TODO: Human or AI | TODO: `human:name` or `agent-name/version` | TODO: `@account`, or whose account the agent uses | |
+| Accountable leader | elhedran | Human | `human:elhedran` | `@elhedran` | None |
+| Product owner | elhedran | Human | `human:elhedran` | `@elhedran` | None |
+| Tech lead | elhedran | Human | `human:elhedran` | `@elhedran` | None |
+| Builder | Claude | AI | `claude-code` | uses `@elhedran` |  |
+| Reviewer | elhedran | Human | `human:elhedran` | `@elhedran` | None |
 
 ## What each role does
 
@@ -44,8 +46,6 @@ roles. A deputy decides when that person is away, or when their own agent did th
 | Reviewer | Checks the work against what was asked | An approval, or a list of what is missing | Fix the work themselves, then approve it |
 
 ## Who decides
-
-TODO: these rows are a starting point. Change them to fit, and keep the list short.
 
 | Decision | Who answers | Who approves |
 | --- | --- | --- |

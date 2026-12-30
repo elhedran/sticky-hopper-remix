@@ -5,9 +5,11 @@ description: "What is in place, what was left out and why, and who is responsibl
 kind: rule
 iso_kind: normative
 iso_27001: "6.1.3 d"
-owner: "TODO: an id from roles.md"
-status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+owner: "human:elhedran"
+status: stable
+stale_after: "2027-06-30T00:00:00Z"
+verified:
+  - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
 ---
 
 # Controls list
@@ -22,41 +24,40 @@ stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
 **Status** is *Used*, *Not yet* or *Left out*. The last two always have a reason.
 **Responsible** is a person or an agent.
 
-TODO: name who is responsible for each line. Change a day one line to *Used* once its
-document is approved. Replace any reason that isn't true for you. When something in *Revisit when*
+When something in *Revisit when*
 happens, open a ticket to start using that line.
 
 | Document | Status | Responsible | Reason | Revisit when |
 | --- | --- | --- | --- | --- |
-| [Role and approval table](roles.md) | TODO: Used | TODO | Stops every question going to one person, or agents guessing | |
-| [Risk levels](risk-levels.md) | TODO: Used | TODO | Safe work gets light review, risky work gets heavy review | |
-| [Organization links](organization.md) | TODO: Used | TODO | Stops this product breaking rules from above it | |
-| [Repositories and access](repositories.md) | TODO: Used | TODO | The right people can read and change each part | |
-| [Document rules](document-rules.md) | TODO: Used | TODO | Stops agents acting on outdated information | |
-| [Controls list](controls.md) | TODO: Used | TODO | People delegate when they know what is in place | |
-| [Index](../../AGENTS.md) | TODO: Used | TODO | Agents can find what exists | |
-| [Principles](../policy/principles.md) | TODO: Used | TODO | Similar trade-offs go the same way | |
-| [Tickets](../procedures/tickets.md) | TODO: Used | TODO | Work can be seen, planned and handed over | |
-| [Workflow](../procedures/workflow.md) | TODO: Used | TODO | People and agents can work at once without clashing | |
-| [How to contribute](../procedures/contributing.md) | TODO: Used | TODO | Everyone, human or AI, starts from the same rules | |
-| [Risk treatment process](../procedures/risk-treatment.md) | TODO: Used | TODO | Stops every risk becoming an immediate requirement | |
-| [Leader review](../procedures/leader-review.md) | TODO: Used | TODO | Someone notices when a line in this list needs to change | |
-| [Requirements with non-goals](../requirements/index.md) | TODO: Used | TODO | Stops agents building more than was asked | |
-| [Decision records](../records/decisions/index.md) | TODO: Used | TODO | Stops settled choices being reopened | |
-| [Risk list](../records/risks/index.md) | TODO: Used | TODO | Deferred risks don't get lost or keep being raised | |
-| Document and approval checks: in `.github` | TODO: Used | TODO | Nobody has to check links, fields and approvals by hand | |
-| [See progress](../procedures/progress.md) | Not yet | TODO | One person can see their own work | A second person needs to follow it |
-| [Link a code repository](../procedures/link-code-repository.md) | Not yet | TODO | No separate code repository yet | The first one is linked |
-| [Team changes](../procedures/team-changes.md) | Not yet | TODO | The team is set at setup | Someone joins, leaves or changes role |
-| [Release](../procedures/release.md) | Not yet | TODO | Nothing to release yet | The first release is being planned |
-| [Incidents](../procedures/incidents.md) | Not yet | TODO | Nobody uses it yet | The first release is planned, or it handles real data |
-| [Conventions](../standards/conventions.md), [contracts](../standards/contracts/README.md), [glossary](../standards/glossary.md) | Not yet | TODO | Nothing has been done inconsistently yet | Every session does it differently |
-| Automated checks on the code: kept with the code | Not yet | TODO | No written rule is being ignored yet | A written rule keeps being ignored |
-| [Agent settings and approved tools](../standards/agent-settings.md) | Not yet | TODO | Few agents, set up the same way | Agents have different tools or permissions |
-| [Audit for stale documents](../procedures/document-audit.md) | Not yet | TODO | Too few filled-in documents to go stale | We pass 20 filled-in documents, or a stale one misleads someone |
-| Test and review evidence: kept on the pull request | Not yet | TODO | Nothing has been built yet | The first ticket is built |
-| [Corrective action log](../records/corrective-actions.md) | Not yet | TODO | No mistake has come back yet | The same mistake comes back |
-| Software logs and monitoring: kept in the monitoring tool | Not yet | TODO | Nothing is running yet | The software first runs, or faults only show once it does |
+| [Role and approval table](roles.md) | Used | `human:elhedran` | Stops every question going to one person, or agents guessing | |
+| [Risk levels](risk-levels.md) | Used | `human:elhedran` | Safe work gets light review, risky work gets heavy review | |
+| [Organization links](organization.md) | Used | `human:elhedran` | Stops this product breaking rules from above it | |
+| [Repositories and access](repositories.md) | Used | `human:elhedran` | The right people can read and change each part | |
+| [Document rules](document-rules.md) | Used | `human:elhedran` | Stops agents acting on outdated information | |
+| [Controls list](controls.md) | Used | `human:elhedran` | People delegate when they know what is in place | |
+| [Index](../../AGENTS.md) | Used | `human:elhedran` | Agents can find what exists | |
+| [Principles](../policy/principles.md) | Used | `human:elhedran` | Similar trade-offs go the same way | |
+| [Tickets](../procedures/tickets.md) | Used | `human:elhedran` | Work can be seen, planned and handed over | |
+| [Workflow](../procedures/workflow.md) | Used | `human:elhedran` | People and agents can work at once without clashing | |
+| [How to contribute](../procedures/contributing.md) | Used | `human:elhedran` | Everyone, human or AI, starts from the same rules | |
+| [Risk treatment process](../procedures/risk-treatment.md) | Used | `human:elhedran` | Stops every risk becoming an immediate requirement | |
+| [Leader review](../procedures/leader-review.md) | Used | `human:elhedran` | Someone notices when a line in this list needs to change | |
+| [Requirements with non-goals](../requirements/index.md) | Used | `human:elhedran` | Stops agents building more than was asked | |
+| [Decision records](../records/decisions/index.md) | Used | `human:elhedran` | Stops settled choices being reopened | |
+| [Risk list](../records/risks/index.md) | Used | `human:elhedran` | Deferred risks don't get lost or keep being raised | |
+| Document and approval checks: in `.github` | Used | `human:elhedran` | Nobody has to check links, fields and approvals by hand | |
+| [See progress](../procedures/progress.md) | Used | `human:elhedran` | Work can be seen and put in order on one board | |
+| [Link a code repository](../procedures/link-code-repository.md) | Not yet | `human:elhedran` | The code is in this repository | A separate code repository appears |
+| [Team changes](../procedures/team-changes.md) | Not yet | `human:elhedran` | The team is set at setup | Someone joins, leaves or changes role |
+| [Release](../procedures/release.md) | Used | `human:elhedran` | A published file can't be changed, so the steps are settled early | |
+| [Incidents](../procedures/incidents.md) | Used | `human:elhedran` | A bad version could lose items or damage worlds | |
+| [Conventions](../standards/conventions.md), [contracts](../standards/contracts/README.md), [glossary](../standards/glossary.md) | Not yet | `human:elhedran` | Nothing has been done inconsistently yet | Every session does it differently |
+| Automated checks on the code: kept with the code | Not yet | `human:elhedran` | No written rule is being ignored yet | A written rule keeps being ignored |
+| [Agent settings and approved tools](../standards/agent-settings.md) | Not yet | `human:elhedran` | Few agents, set up the same way | Agents have different tools or permissions |
+| [Audit for stale documents](../procedures/document-audit.md) | Not yet | `human:elhedran` | Too few filled-in documents to go stale | We pass 20 filled-in documents, or a stale one misleads someone |
+| Test and review evidence: kept on the pull request | Not yet | `human:elhedran` | Nothing has been built yet | The first ticket is built |
+| [Corrective action log](../records/corrective-actions.md) | Not yet | `human:elhedran` | No mistake has come back yet | The same mistake comes back |
+| Software logs and monitoring: kept in the monitoring tool | Not yet | `human:elhedran` | Nothing is running yet | The software first runs, or faults only show once it does |
 
 ## Skills
 
