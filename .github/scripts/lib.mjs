@@ -70,3 +70,7 @@ export function team(rolesText) {
       account: account.match(/@([A-Za-z0-9-]+)/)?.[1]?.toLowerCase(),
     }));
 }
+
+// Tickets a pull request names, such as "Closes #42" or "Part of #42".
+export const ticketsIn = (body) =>
+  [...new Set([...(body ?? "").matchAll(/\b(?:close[sd]?|fix(?:e[sd])?|resolve[sd]?|part of):? +#(\d+)/gi)].map(([, n]) => Number(n)))];

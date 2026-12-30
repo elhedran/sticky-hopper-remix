@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { approvers, isAlone, newClaims, problemsWith } from "./check-approval.mjs";
+import { approvers, isAlone, newClaims, problemsWith, reasonsForPerson } from "./check-approval.mjs";
 import { brokenLinks, checkDocument, setupProblems } from "./check-documents.mjs";
-import { DAY_ONE, frontmatter, team } from "./lib.mjs";
+import { claimsIn, problemsWith as evidenceProblems, testsIn } from "./check-evidence.mjs";
+import { DAY_ONE, frontmatter, team, ticketsIn } from "./lib.mjs";
 import { isStale } from "./stale-documents.mjs";
 import { labelToAdd } from "./ticket-labels.mjs";
 
@@ -103,4 +104,47 @@ test("only approved, open documents go stale", () => {
   assert.equal(isStale({ status: "stable", stale_after: "2027-01-01T00:00:00Z" }, now), true);
   assert.equal(isStale({ status: "draft", stale_after: "2027-01-01T00:00:00Z" }, now), false);
   assert.equal(isStale({ status: "stable", risk_status: "Closed", stale_after: "2027-01-01T00:00:00Z" }, now), false);
+});
+test("an alone comment counts only after the latest change", () => {
+  const said = [{ user: { login: "Me" }, body: "Approved", created_at: "2027-01-01T10:00:00Z" }];
+  const when = (changedAt) => approvers({ reviews: [], comments: said, author: "me", head: "new", alone: true, changedAt: Date.parse(changedAt) });
+  assert.ok(when("2027-01-01T09:59:00Z").has("me"));
+  assert.equal(when("2027-01-01T10:01:00Z").size, 0);
+});
+test("finds the tickets a pull request names", () => {
+  assert.deepEqual(ticketsIn("Closes #4\nPart of #9, and see #7. closes #4"), [4, 9]);
+  assert.deepEqual(ticketsIn(null), []);
+});
+const ticket = (level, number = 4) => ({ number, body: `### Risk level\r\n\r\n${level}` });
+test("code, tests, build files and placeholder art need no person", () => {
+  const paths = ["src/main/java/A.java", "src/gametest/java/T.java", "build.gradle", "gradle/wrapper/gradle-wrapper.jar", "gradlew", "art/sketches/a.svg", "art/placeholder/b.svg"];
+  assert.deepEqual(reasonsForPerson(paths, [ticket("medium")]), []);
+});
+test("documents, checks, final art and anything unlisted need a person", () => {
+  for (const path of ["docs/records/risks/R-0009-x.md", "docs/a.txt", "README.md", "AGENTS.md", ".github/workflows/tests.yml", "art/slime.svg", "src/main/resources/assets/x.png", "LICENSE", ".claude/settings.json"])
+    assert.equal(reasonsForPerson(["src/A.java", path], [ticket("low")]).length, 1, path);
+});
+test("high risk, or a risk nobody can see, needs a person", () => {
+  assert.match(reasonsForPerson(["src/A.java"], [ticket("low"), ticket("high", 5)]).join(), /#5 is high risk/);
+  assert.match(reasonsForPerson(["src/A.java"], []).join(), /no ticket/);
+  assert.match(reasonsForPerson(["src/A.java"], [{ number: 6, body: "no form" }]).join(), /#6 has no risk level/);
+  assert.deepEqual(reasonsForPerson(["src/A.java"], [ticket("low"), { number: 9, body: "### Suggested level\n\nmedium" }]), []);
+});
+test("reads which criteria are claimed, and which have no test", () => {
+  const body = "- **AC-1**, runs: test\r\n- AC-2, AC-3: both\n* AC-14: no test, because a person judges art\n- AC-5: no test\nAC-17 isn't claimed.\n- See AC-9";
+  assert.deepEqual(claimsIn(body), { tested: [1, 2, 3, 5], untested: [14] });
+});
+const report = testsIn('<testsuite><testcase name="t:a_ac1pushes" time="0"/><testcase name="t:a_ac16runs" time="0"/><testcase name="t:a_ac2_x" time="0"><failure message="no"/></testcase></testsuite>');
+const evidence = (body, reports = { plain: report }, criteria = [1, 2, 3, 14, 16]) => evidenceProblems({ body: `Closes #4\n${body}`, reports, criteria }).join();
+test("a claim needs a test that names it, ran and passed", () => {
+  assert.equal(evidence("- AC-1: test\n- AC-14: no test, because a person judges it"), "");
+  assert.match(evidence("- AC-2: test"), /ac2_x failed/);
+  assert.match(evidence("- AC-3: test"), /no test names it/);
+  assert.match(evidence("- AC-1: test", { plain: report, lithium: [] }), /no test names it \(lithium\)/);
+  assert.match(evidence("- AC-1: test", {}), /no test reports/);
+  assert.match(evidence("- AC-99: no test, because reasons"), /isn't in the requirement/);
+});
+test("evidence needs a ticket, but not a claim", () => {
+  assert.equal(evidence(""), "");
+  assert.match(evidenceProblems({ body: "No ticket", reports: {}, criteria: null }).join(), /No ticket is named/);
 });

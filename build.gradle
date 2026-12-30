@@ -37,6 +37,8 @@ loom {
 	runs.configureEach {
 		// The tests check this, so a run can't claim Lithium without having it.
 		property 'sticky_hopper_remix.expectLithium', withLithium.toString()
+		// The Evidence check reads this to see which tests ran and passed.
+		property 'fabric-api.gametest.report-file', file('build/gametest-report.xml').absolutePath
 	}
 }
 

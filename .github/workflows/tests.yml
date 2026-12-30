@@ -1,12 +1,16 @@
 # Builds the mod and runs its tests in the game, as "Who checks what" in
-# docs/procedures/workflow.md asks: on plain Fabric, and again with Lithium.
+# docs/procedures/workflow.md asks: on plain Fabric, and again with Lithium. The Evidence check then
+# compares what the pull request claims with the tests that ran.
 name: Tests
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited]
   push:
     branches: [main]
 permissions:
   contents: read
+  pull-requests: read
+  issues: read
 jobs:
   game:
     name: Tests (${{ matrix.name }})
@@ -17,8 +21,10 @@ jobs:
       matrix:
         include:
           - name: plain Fabric
+            report: plain-fabric
             args: ""
           - name: with Lithium
+            report: with-lithium
             args: "-PwithLithium"
     steps:
       - uses: actions/checkout@v6
@@ -29,6 +35,11 @@ jobs:
           java-version: 25
           cache: gradle
       - run: ./gradlew build ${{ matrix.args }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ${{ matrix.report }}
+          path: build/gametest-report.xml
   tests:
     # One name to require on main, whatever the runs above are called.
     name: Tests
@@ -37,3 +48,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: test "${{ needs.game.result }}" = success
+  evidence:
+    name: Evidence
+    needs: game
+    if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v8
+        with:
+          path: reports
+      - run: node .github/scripts/check-evidence.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          REPORTS: reports
+          RUNS: plain-fabric,with-lithium
