@@ -43,6 +43,11 @@ we can notice when it breaks the rule:
 - The push rule is tried with Lithium first, before the rest of the block is built.
 - The tests run again whenever we move to a new Lithium version.
 
+**If that gets too complex,** we do what the original mod did: our mod tells Lithium to switch off its
+hopper optimisation. The sticky rule then works through Minecraft's own code. The cost is that every
+hopper in the game loses Lithium's speed-up, not only sticky ones, so the release notes say so. The
+tests still run with Lithium installed.
+
 # Proof it's closed
 
 The tests for AC-1 and AC-8 in the [block requirement](../../requirements/REQ-0004-sticky-hopper-block.md)
