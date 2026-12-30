@@ -11,6 +11,7 @@ stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
   - {by: "human:elhedran", at: 2026-12-30T15:20:00Z, pr: 31}
+  - {by: "human:elhedran", at: 2026-12-30T16:51:00Z, pr: 0}
 ---
 
 # Controls list
@@ -49,13 +50,13 @@ happens, open a ticket to start using that line.
 | Document and approval checks: in `.github` | Used | `human:elhedran` | Nobody has to check links, fields and approvals by hand, or notice which changes need a person | |
 | [See progress](../procedures/progress.md) | Used | `human:elhedran` | Work can be seen and put in order on one board | |
 | [Link a code repository](../procedures/link-code-repository.md) | Not yet | `human:elhedran` | The code is in this repository | A separate code repository appears |
-| [Team changes](../procedures/team-changes.md) | Not yet | `human:elhedran` | The team is set at setup | Someone joins, leaves or changes role |
+| [Team changes](../procedures/team-changes.md) | Used | `human:elhedran` | A second agent joined, and access is easy to forget | |
 | [Release](../procedures/release.md) | Used | `human:elhedran` | A published file can't be changed, so the steps are settled early | |
 | [Incidents](../procedures/incidents.md) | Used | `human:elhedran` | A bad version could lose items or damage worlds | |
 | [Conventions](../standards/conventions.md) | Used | `human:elhedran` | Agents can't guess the art and code reuse rules | |
 | [Contracts](../standards/contracts/README.md), [glossary](../standards/glossary.md) | Not yet | `human:elhedran` | Nothing has been done inconsistently yet | Every session does it differently |
 | Automated checks on the code: *Tests* and *Evidence*, in `.github` | Used | `human:elhedran` | Code merges on [test evidence](../procedures/workflow.md#who-checks-what), so something has to check it | |
-| [Agent settings and approved tools](../standards/agent-settings.md) | Not yet | `human:elhedran` | Few agents, set up the same way | Agents have different tools or permissions |
+| [Agent settings and approved tools](../standards/agent-settings.md) | Used | `human:elhedran` | The two agents have different access | |
 | [Audit for stale documents](../procedures/document-audit.md) | Not yet | `human:elhedran` | Too few filled-in documents to go stale | We pass 20 filled-in documents, or a stale one misleads someone |
 | Test and review evidence: kept on the pull request | Used | `human:elhedran` | A person can see what was proven, and how | |
 | [Corrective action log](../records/corrective-actions.md) | Not yet | `human:elhedran` | No mistake has come back yet | The same mistake comes back |

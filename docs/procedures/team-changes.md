@@ -5,9 +5,11 @@ description: "What to do when a person or agent joins, leaves or changes role."
 kind: rule
 iso_kind: normative
 iso_27001: "A.5.11, A.5.18, A.6.5"
-owner: "TODO: an id from roles.md"
-status: draft
-stale_after: "TODO: review date, such as 2027-06-30T00:00:00Z"
+owner: "human:elhedran"
+status: stable
+stale_after: "2027-06-30T00:00:00Z"
+verified:
+  - {by: "human:elhedran", at: 2026-12-30T16:51:00Z, pr: 0}
 ---
 
 # Team changes
