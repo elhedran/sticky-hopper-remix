@@ -16,8 +16,8 @@ A Fabric mod for Minecraft Java that adds one block, the sticky hopper. It works
 hopper, except that it never pushes out the last item in a slot. Anything else can still take that
 item, such as a player or a hopper below.
 
-**Where it is up to:** the project builds and runs its tests, but the block isn't in it yet. There is
-nothing to download.
+**Where it is up to:** the block works and is tested, with placeholder art. The slime art is next. There is
+no release yet.
 
 ## Find your way around
 
@@ -35,6 +35,12 @@ second does the same with Lithium installed.
 ```
 ./gradlew build
 ./gradlew build -PwithLithium
+```
+
+This one plays the mod in a real single player world, so it opens a game window:
+
+```bash
+./gradlew runClientGameTest
 ```
 
 Each test starts its name with the acceptance criterion it proves, such as `ac16`.
