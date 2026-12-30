@@ -10,6 +10,7 @@ status: stable
 stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
+  - {by: "human:elhedran", at: 2026-12-30T15:20:00Z, pr: 31}
 ---
 
 # Controls list
@@ -45,7 +46,7 @@ happens, open a ticket to start using that line.
 | [Requirements with non-goals](../requirements/index.md) | Used | `human:elhedran` | Stops agents building more than was asked | |
 | [Decision records](../records/decisions/index.md) | Used | `human:elhedran` | Stops settled choices being reopened | |
 | [Risk list](../records/risks/index.md) | Used | `human:elhedran` | Deferred risks don't get lost or keep being raised | |
-| Document and approval checks: in `.github` | Used | `human:elhedran` | Nobody has to check links, fields and approvals by hand | |
+| Document and approval checks: in `.github` | Used | `human:elhedran` | Nobody has to check links, fields and approvals by hand, or notice which changes need a person | |
 | [See progress](../procedures/progress.md) | Used | `human:elhedran` | Work can be seen and put in order on one board | |
 | [Link a code repository](../procedures/link-code-repository.md) | Not yet | `human:elhedran` | The code is in this repository | A separate code repository appears |
 | [Team changes](../procedures/team-changes.md) | Not yet | `human:elhedran` | The team is set at setup | Someone joins, leaves or changes role |
@@ -53,10 +54,10 @@ happens, open a ticket to start using that line.
 | [Incidents](../procedures/incidents.md) | Used | `human:elhedran` | A bad version could lose items or damage worlds | |
 | [Conventions](../standards/conventions.md) | Used | `human:elhedran` | Agents can't guess the art and code reuse rules | |
 | [Contracts](../standards/contracts/README.md), [glossary](../standards/glossary.md) | Not yet | `human:elhedran` | Nothing has been done inconsistently yet | Every session does it differently |
-| Automated checks on the code: kept with the code | Not yet | `human:elhedran` | No written rule is being ignored yet | A written rule keeps being ignored |
+| Automated checks on the code: *Tests* and *Evidence*, in `.github` | Used | `human:elhedran` | Code merges on [test evidence](../procedures/workflow.md#who-checks-what), so something has to check it | |
 | [Agent settings and approved tools](../standards/agent-settings.md) | Not yet | `human:elhedran` | Few agents, set up the same way | Agents have different tools or permissions |
 | [Audit for stale documents](../procedures/document-audit.md) | Not yet | `human:elhedran` | Too few filled-in documents to go stale | We pass 20 filled-in documents, or a stale one misleads someone |
-| Test and review evidence: kept on the pull request | Not yet | `human:elhedran` | Nothing has been built yet | The first ticket is built |
+| Test and review evidence: kept on the pull request | Used | `human:elhedran` | A person can see what was proven, and how | |
 | [Corrective action log](../records/corrective-actions.md) | Not yet | `human:elhedran` | No mistake has come back yet | The same mistake comes back |
 | Software logs and monitoring: kept in the monitoring tool | Not yet | `human:elhedran` | Nothing is running yet | The software first runs, or faults only show once it does |
 
