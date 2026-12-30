@@ -1,0 +1,20 @@
+name: Ticket link
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+permissions: {}
+jobs:
+  ticket-link:
+    name: Ticket link
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check that the pull request names a ticket
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if printf '%s' "$BODY" | grep -qiE '(close[sd]?|fix(e[sd])?|resolve[sd]?|part of):? +([a-z0-9_.-]+/[a-z0-9_.-]+)?#[0-9]+'; then
+            echo "Ticket found."
+          else
+            echo "::error::Name the ticket, such as 'Closes #42' or 'Part of owner/repository#42'."
+            exit 1
+          fi

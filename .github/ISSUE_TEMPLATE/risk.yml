@@ -1,0 +1,26 @@
+name: Risk
+description: Something that could go wrong. Anyone can add one without asking.
+labels: [risk]
+body:
+  - type: markdown
+    attributes:
+      value: Next, add a file in docs/records/risks using this issue's number. Keep this issue open for as long as the risk is.
+  - type: textarea
+    id: risk
+    attributes:
+      label: What could happen, and what have you seen?
+      description: Leave out secrets, personal data and how to attack it.
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Suggested level
+      options: [low, medium, high]
+    validations:
+      required: true
+  - type: input
+    id: before
+    attributes:
+      label: Must it be dealt with before something happens?
+      description: Name an event someone will notice, such as "customers get access".

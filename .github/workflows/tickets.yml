@@ -1,0 +1,21 @@
+name: Tickets
+on:
+  issues:
+    types: [opened, labeled]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  appetite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the appetite chosen in the form
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ github.event.issue.body }}
+          LABELS: ${{ toJSON(github.event.issue.labels.*.name) }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          label=$(node .github/scripts/ticket-labels.mjs)
+          if [ -n "$label" ]; then gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --add-label "$label"; fi

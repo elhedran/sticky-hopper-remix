@@ -1,0 +1,6 @@
+# Match this to docs/framework/roles.md. The last matching line wins.
+# TODO: remove the "#" and use real accounts.
+# *                       @tech-lead
+# /docs/framework/        @accountable-leader @their-deputy
+# /docs/policy/           @accountable-leader @their-deputy
+# /docs/requirements/     @product-owner @their-deputy

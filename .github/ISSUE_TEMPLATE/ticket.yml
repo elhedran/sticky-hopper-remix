@@ -1,0 +1,35 @@
+name: Ticket
+description: Any work, from a typo to an outcome.
+body:
+  - type: input
+    id: requirement
+    attributes:
+      label: Requirement
+      description: If there is one, paste its permalink and copy nothing from it. Leave "Goal" and "Done when" empty.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: Without a requirement, who needs what, and why? For a sketch, what do we want to learn?
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Without a requirement, what can someone else check? Say what it won't do, too.
+  - type: dropdown
+    id: appetite
+    attributes:
+      label: Appetite
+      description: Sketch gives a feel for it. Solid can be relied on. Polished is for keystone features.
+      options: [sketch, solid, polished]
+      default: 1
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk level
+      description: Medium and high need a requirement. High also needs you to ask first. If unsure, pick the higher one.
+      options: [low, medium, high]
+    validations:
+      required: true

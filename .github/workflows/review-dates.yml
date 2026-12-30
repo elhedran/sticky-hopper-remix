@@ -1,0 +1,26 @@
+name: Review dates
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  review-dates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open or update one issue listing what is due
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node .github/scripts/stale-documents.mjs > due.md
+          if [ ! -s due.md ]; then echo "Nothing is due."; exit 0; fi
+          printf '\nEach owner checks theirs, then sets a new date by pull request.\n' >> due.md
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --label review-date --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --repo "$GITHUB_REPOSITORY" --body-file due.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Documents past their review date" --label review-date --body-file due.md
+          fi

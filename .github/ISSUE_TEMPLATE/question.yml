@@ -1,0 +1,26 @@
+name: Question
+description: Something you need answered, or approved, before you can go on.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: Assign this to the person the role table names. Silence is never a yes.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need to know or do?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options, and what you recommend
+    validations:
+      required: true
+  - type: input
+    id: blocks
+    attributes:
+      label: What does it block?
+      description: Link the ticket, or write "Nothing yet".
+    validations:
+      required: true

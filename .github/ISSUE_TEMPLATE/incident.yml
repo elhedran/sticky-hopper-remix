@@ -1,0 +1,29 @@
+name: Incident
+description: Something is broken, leaked or exposed. Tell a person first.
+labels: [incident]
+body:
+  - type: markdown
+    attributes:
+      value: Leave out secrets, personal data and how to repeat an attack.
+  - type: textarea
+    id: what
+    attributes:
+      label: What is happening, and since when?
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Who is affected?
+    validations:
+      required: true
+  - type: input
+    id: told
+    attributes:
+      label: Who have you told?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: What has been done so far?

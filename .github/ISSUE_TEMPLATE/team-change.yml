@@ -1,0 +1,29 @@
+name: Team change
+description: A person or agent joins, leaves or changes role.
+labels: [team]
+body:
+  - type: dropdown
+    id: change
+    attributes:
+      label: Change
+      options: [joining, changing role, leaving, new model version]
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Who, and from when?
+      description: Use their id from the role table, or the one they will get.
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: Role, deputy and access
+      description: The least access that works, or the access to remove.
+    validations:
+      required: true
+  - type: textarea
+    id: owns
+    attributes:
+      label: If leaving, what do they own and who takes it?
