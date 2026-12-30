@@ -12,6 +12,7 @@ owner: "human:elhedran"
 stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:31:00Z, pr: 14}
+  - {by: "human:elhedran", at: 2026-12-30T15:16:00Z, pr: 30}
 ---
 
 # Goal
@@ -29,7 +30,7 @@ minecart below. In every other way it is a normal hopper.
 - It doesn't stop anything else from taking the last item. The rule is only about what it pushes.
 - No special handling for unstackable items, and no limit of one slot for each item.
 - No way to turn it back into a normal hopper, just as a sticky piston can't be turned back.
-- No particles, special keys, extra clicks or settings.
+- No particles, special keys, extra clicks or settings of its own.
 - The mod's name, descriptions and notes never call it an item filter.
 - No promise about mods other than Lithium.
 
@@ -60,7 +61,11 @@ minecart below. In every other way it is a normal hopper.
 - **AC-12:** It has green slime on the block and the item. Players can tell it from a normal hopper from the
   top, the sides and in the inventory, by shape as well as colour.
 - **AC-13:** With a resource pack that changes the hopper's textures, the slime appears over the pack's hopper.
-- **AC-14:** A human has approved or made the final art.
+- **AC-14:** A human has approved or made the final art, at every size it comes in.
+- **AC-18:** The SVG source draws the slime as shapes, not pixel squares. The build makes it at 16, 32,
+  64 and 128 pixels from that source, and each larger size shows more detail.
+- **AC-19:** Players get the 16 pixel art, vanilla's size, unless they choose otherwise. The larger sizes
+  come with the mod as optional resource packs, switched on in Minecraft's own menu.
 - **AC-15:** The mod is called Sticky Hopper Remix. The block is called Sticky Hopper, with the permanent id
   `sticky_hopper_remix:sticky_hopper`.
 
