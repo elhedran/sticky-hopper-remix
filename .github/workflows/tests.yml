@@ -1,0 +1,39 @@
+# Builds the mod and runs its tests in the game, as "Who checks what" in
+# docs/procedures/workflow.md asks: on plain Fabric, and again with Lithium.
+name: Tests
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  game:
+    name: Tests (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: plain Fabric
+            args: ""
+          - name: with Lithium
+            args: "-PwithLithium"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: gradle/actions/wrapper-validation@v6
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 25
+          cache: gradle
+      - run: ./gradlew build ${{ matrix.args }}
+  tests:
+    # One name to require on main, whatever the runs above are called.
+    name: Tests
+    needs: game
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.game.result }}" = success
