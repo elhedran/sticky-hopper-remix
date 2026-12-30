@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>Sticky spout, item</title>
+  <path fill="#c9f5a8" d="M6 10h1v1h-1zM7 12h1v1h-1z"/>
+  <path fill="#94dc72" d="M4 9h8v1h-8z"/>
+  <path fill="#69bb4d" d="M7 10h3v1h-3zM6 11h4v1h-4zM6 12h1v1h-1zM8 12h2v1h-2zM6 13h3v1h-3zM7 14h1v1h-1z"/>
+  <path fill="#3f8432" d="M5 10h1v1h-1zM10 10h1v1h-1zM9 13h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM7 15h1v1h-1z"/>
+</svg>
