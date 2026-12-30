@@ -51,7 +51,8 @@ happens, open a ticket to start using that line.
 | [Team changes](../procedures/team-changes.md) | Not yet | `human:elhedran` | The team is set at setup | Someone joins, leaves or changes role |
 | [Release](../procedures/release.md) | Used | `human:elhedran` | A published file can't be changed, so the steps are settled early | |
 | [Incidents](../procedures/incidents.md) | Used | `human:elhedran` | A bad version could lose items or damage worlds | |
-| [Conventions](../standards/conventions.md), [contracts](../standards/contracts/README.md), [glossary](../standards/glossary.md) | Not yet | `human:elhedran` | Nothing has been done inconsistently yet | Every session does it differently |
+| [Conventions](../standards/conventions.md) | Used | `human:elhedran` | Agents can't guess the art and code reuse rules | |
+| [Contracts](../standards/contracts/README.md), [glossary](../standards/glossary.md) | Not yet | `human:elhedran` | Nothing has been done inconsistently yet | Every session does it differently |
 | Automated checks on the code: kept with the code | Not yet | `human:elhedran` | No written rule is being ignored yet | A written rule keeps being ignored |
 | [Agent settings and approved tools](../standards/agent-settings.md) | Not yet | `human:elhedran` | Few agents, set up the same way | Agents have different tools or permissions |
 | [Audit for stale documents](../procedures/document-audit.md) | Not yet | `human:elhedran` | Too few filled-in documents to go stale | We pass 20 filled-in documents, or a stale one misleads someone |
