@@ -24,7 +24,3 @@ A requirement stands by itself. When you plan to build it, open a new issue:
 
 An approved requirement with no issue is agreed but not planned. One can have several issues. If it
 changes, follow [the workflow](../procedures/workflow.md#if-a-requirement-changes).
-
-## Example
-
-- [REQ-0000 Example (invented): Staff can share files with each other](EXAMPLE.md): Staff can upload a file and send a colleague a link to it.

@@ -14,7 +14,3 @@ out names, wording and other small choices; the pull request is enough.
 2. Get it approved by the person in the [role table](../../framework/roles.md#who-decides), in its own
    pull request. Code that relies on it waits.
 3. If it creates a rule, put the rule in a standard or procedure and link the two.
-
-## Example
-
-- [D-0000 Example (invented): Delete uploaded files after 30 days](EXAMPLE.md): We chose to delete uploaded files after 30 days instead of keeping them until someone removes them.
