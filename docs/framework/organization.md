@@ -6,8 +6,10 @@ kind: rule
 iso_kind: normative
 iso_27001: "4.1, 5.2"
 owner: "human:elhedran"
-status: draft
+status: stable
 stale_after: "2027-06-30T00:00:00Z"
+verified:
+  - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
 ---
 
 # Organization links
