@@ -1,0 +1,68 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+// ./gradlew build -PwithLithium runs the same tests with Lithium installed.
+def withLithium = providers.gradleProperty('withLithium').isPresent()
+
+repositories {
+	exclusiveContent {
+		forRepository {
+			maven {
+				name = 'Modrinth'
+				url = 'https://api.modrinth.com/maven'
+			}
+		}
+		filter {
+			includeGroup 'maven.modrinth'
+		}
+	}
+}
+
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'sticky_hopper_remix_test'
+		enableGameTests = true
+		enableClientGameTests = false
+	}
+}
+
+loom {
+	mods {
+		'sticky_hopper_remix' {
+			sourceSet sourceSets.main
+		}
+	}
+	runs.configureEach {
+		// The tests check this, so a run can't claim Lithium without having it.
+		property 'sticky_hopper_remix.expectLithium', withLithium.toString()
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+
+	if (withLithium) {
+		gametestRuntimeOnly "maven.modrinth:lithium:${lithium_version}"
+	}
+}
+
+processResources {
+	def version = project.version
+	inputs.property 'version', version
+	filesMatching('fabric.mod.json') {
+		expand 'version': version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.release = 25
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
