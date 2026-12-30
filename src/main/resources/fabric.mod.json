@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "sticky_hopper_remix",
+	"version": "${version}",
+	"name": "Sticky Hopper Remix",
+	"description": "Adds a hopper that never pushes out the last item in a slot.",
+	"authors": ["elhedran"],
+	"contributors": ["SoGCuicui, author of the original Sticky Hopper"],
+	"contact": {
+		"sources": "https://github.com/elhedran/sticky-hopper-remix",
+		"issues": "https://github.com/elhedran/sticky-hopper-remix/issues"
+	},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["io.github.elhedran.stickyhopperremix.StickyHopperRemix"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
