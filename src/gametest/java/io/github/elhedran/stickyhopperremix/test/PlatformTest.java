@@ -21,14 +21,14 @@ public class PlatformTest {
 	}
 
 	@GameTest
-	public void ac16AcceptsNoOtherMinecraftVersion(GameTestHelper helper) throws VersionParsingException {
+	public void ac16AcceptsMinecraft26_4_1OrLater(GameTestHelper helper) throws VersionParsingException {
 		ModDependency minecraft = LOADER.getModContainer(StickyHopperRemix.MOD_ID).orElseThrow().getMetadata().getDependencies().stream()
 				.filter(dependency -> dependency.getKind() == ModDependency.Kind.DEPENDS && dependency.getModId().equals("minecraft"))
 				.findFirst().orElseThrow();
-		check(minecraft.matches(Version.parse("26.4.1")), "it refuses Minecraft 26.4.1");
-		for (String other : new String[] {"26.4", "26.4.2", "26.5"}) {
-			check(!minecraft.matches(Version.parse(other)), "it accepts Minecraft " + other);
+		for (String supported : new String[] {"26.4.1", "26.4.2", "26.5"}) {
+			check(minecraft.matches(Version.parse(supported)), "it refuses Minecraft " + supported);
 		}
+		check(!minecraft.matches(Version.parse("26.4")), "it accepts Minecraft 26.4");
 		helper.succeed();
 	}
 
