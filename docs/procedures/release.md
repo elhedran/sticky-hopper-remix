@@ -13,6 +13,7 @@ verified:
   - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 17}
   - {by: "human:elhedran", at: 2026-12-31T06:27:00Z, pr: 46}
   - {by: "human:elhedran", at: 2026-12-31T06:54:00Z, pr: 60}
+  - {by: "human:elhedran", at: 2026-12-31T07:09:00Z, pr: 0}
 ---
 
 # Release
@@ -33,7 +34,8 @@ Releasing to users is always at the "ask first" level.
    - every test that was changed or removed, and why
    - every acceptance criterion that no test could prove
 2. **Write the notes** as a draft GitHub Release: what changed, and which Minecraft
-   versions it works with. Attach the mod file. Releases here are immutable: once published, the
+   versions it works with. The title names the mod loader and the Minecraft version we test, such as
+   `Sticky Hopper Remix 0.1.0 (Fabric 26.4.1)`. Attach the mod file. Releases here are immutable: once published, the
    file and tag can't change, so try that exact file in a test world while it is a draft.
 3. **Say how to undo it.** A published file is never replaced, and removing it from a site doesn't
    remove it from anyone's game. So the product owner marks the bad version, or hides it, on every
