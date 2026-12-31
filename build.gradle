@@ -85,6 +85,11 @@ processResources {
 	}
 }
 
+base {
+	// The file says which mod loader it is for.
+	archivesName = "${project.name}-fabric"
+}
+
 jar {
 	def name = project.name
 	from('LICENSE') {
