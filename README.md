@@ -16,8 +16,31 @@ A Fabric mod for Minecraft Java that adds one block, the sticky hopper. It works
 hopper, except that it never pushes out the last item in a slot. Anything else can still take that
 item, such as a player or a hopper below.
 
-**Where it is up to:** the block works and is tested, with placeholder art. The slime art is next. There is
-no release yet.
+**Where it is up to:** the block works and is tested. The first release is a preview, `0.1.0-pre1`, for
+trying out in a test world.
+
+## Install it
+
+You need Minecraft Java Edition 26.4.1, Fabric Loader 0.20.1 or later, and Fabric API. Later Minecraft
+versions can load the mod, but we haven't tested them.
+
+1. Run Minecraft 26.4.1 once from the Minecraft Launcher, then close the game and the launcher.
+2. Run the [Fabric installer](https://fabricmc.net/use/installer/). On the **Client** tab, choose
+   Minecraft **26.4.1** and select **Install**.
+3. Download [Fabric API](https://modrinth.com/mod/fabric-api/versions) for 26.4.1.
+4. Download the mod's `.jar` file from [Releases](https://github.com/elhedran/sticky-hopper-remix/releases).
+5. Put both `.jar` files in your `mods` folder. Create the folder if it isn't there:
+   - Windows: `%appdata%\.minecraft\mods`
+   - macOS: `~/Library/Application Support/minecraft/mods`
+   - Linux: `~/.minecraft/mods`
+6. In the launcher, choose the Fabric profile for 26.4.1 and select **Play**.
+
+To play on a server, put both files in the `mods` folder of the Fabric server and of every player.
+
+To craft a sticky hopper, put a slimeball directly above a hopper.
+
+**Back up your world before you add or remove the mod.** Removing it can delete your sticky hoppers and
+everything inside them.
 
 ## Find your way around
 
