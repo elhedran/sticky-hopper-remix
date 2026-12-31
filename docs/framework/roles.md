@@ -11,6 +11,7 @@ stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
   - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 17}
+  - {by: "human:elhedran", at: 2026-12-30T16:51:00Z, pr: 42}
 ---
 
 # Role and approval table
@@ -34,6 +35,7 @@ roles. A deputy decides when that person is away, or when their own agent did th
 | Product owner | elhedran | Human | `human:elhedran` | `@elhedran` | None |
 | Tech lead | elhedran | Human | `human:elhedran` | `@elhedran` | None |
 | Builder | Claude | AI | `claude-code` | uses `@elhedran` |  |
+| Community manager | Claude, with its [own instructions](../../.claude/agents/community-manager.md) | AI | `claude-community` | None. The builder posts its drafts | None |
 | Reviewer | elhedran | Human | `human:elhedran` | `@elhedran` | None |
 
 ## What each role does
@@ -44,6 +46,7 @@ roles. A deputy decides when that person is away, or when their own agent did th
 | Product owner | Says what is needed, sets the order of work and each ticket's appetite | A ticket or an approved requirement | Say how to build it |
 | Tech lead | Decides how it is built, sorts new risks, looks after access | Rules, decisions and answers | Change what was asked for |
 | Builder | Does one ticket at a time, inside its goal | A pull request with evidence | Add extras, or review their own work |
+| Community manager | Writes what players read, such as the store pages: what the mod does, and why it is built this way | A draft, and a list of facts it couldn't confirm | Publish, reply to players, or promise anything the requirement doesn't |
 | Reviewer | Checks the work against what was asked | An approval, or a list of what is missing | Fix the work themselves, then approve it |
 
 ## Who decides
@@ -59,6 +62,7 @@ roles. A deputy decides when that person is away, or when their own agent did th
 | Work at the "ask first" level | Tech lead | Tech lead |
 | How to respond to a risk, and accepting one | Risk owner | Whoever the [risk limits](risk-levels.md#risk-limits) name |
 | Releasing to users | Tech lead | Product owner |
+| What the store pages say | Community manager | Product owner |
 | Tools and access for people and agents | Tech lead | Accountable leader |
 | Whether work meets its requirement | Reviewer, or the checks for [code alone](../procedures/workflow.md#who-checks-what) | Reviewer, or the product owner at the release for code alone |
 | Anything beyond the team's authority | Accountable leader | The person named in [organization links](organization.md) |
