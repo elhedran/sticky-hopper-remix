@@ -7,19 +7,19 @@ raised_by: "claude-community"
 level: "Medium"
 level_reason: "We could lose one of three release sites, or have the page taken down, but no player loses anything"
 level_date: 2026-12-31
-level_confirmed_by: ""
+level_confirmed_by: "human:elhedran"
 owner: "human:elhedran"
-response: Undecided
+response: Fix now
 must_be_done_before: ""
-responsible: ""
+responsible: "claude-code"
 accepted_by: ""
-closed_by: ""
-closed_on: ""
+closed_by: "human:elhedran"
+closed_on: 2026-12-31
 stale_after: "2027-06-30T00:00:00Z"
-risk_status: New
-status: draft
-kind: rule
-iso_kind: normative
+risk_status: Closed
+status: stable
+kind: proof
+iso_kind: evidential
 iso_27001: "6.1.3 e, 8.2, 8.3"
 ---
 
@@ -44,19 +44,20 @@ For CurseForge, we found only a rule that AI pictures which could mislead need a
 the [content rules](https://modrinth.com/legal/rules) and
 [how to disclose AI](https://support.modrinth.com/en/articles/16551575-disclosure-and-usage-of-ai).
 
-Options:
+Options we looked at:
 
-1. **Ask Modrinth first**, describing plainly how the mod is made. Recommended.
+1. **Ask Modrinth first**, describing plainly how the mod is made.
 2. **Release on GitHub and CurseForge only**, and leave Modrinth out.
 3. **Have a person make more of it.** elhedran could draw the icon and art, for example. That settles
    the images, but maybe not the code.
 
-Whichever we choose, the pages say openly that AI wrote the code.
+Whichever we chose, the store pages say openly that AI wrote the code.
 
 # Response
 
-Undecided.
+On 31 December 2026 elhedran chose option 2: leave Modrinth out.
 
 # Proof it's closed
 
-An answer from Modrinth that allows the project, or a decision to release without it.
+The [decision](../decisions/D-0048-no-modrinth.md) to release without it, and release steps that no longer name
+Modrinth.
