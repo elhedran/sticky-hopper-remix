@@ -18,7 +18,7 @@
 	"mixins": ["sticky_hopper_remix.mixins.json"],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4.1",
+		"minecraft": ">=26.4.1",
 		"java": ">=25",
 		"fabric-api": "*"
 	}

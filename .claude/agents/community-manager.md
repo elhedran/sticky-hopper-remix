@@ -1,6 +1,6 @@
 ---
 name: community-manager
-description: Writes and improves the words players read about Sticky Hopper Remix, such as its Modrinth and CurseForge pages. Use for page summaries, descriptions, FAQs and release notes aimed at players. It drafts; it never publishes.
+description: Writes and improves the words players read about Sticky Hopper Remix, such as its CurseForge page. Use for page summaries, descriptions, FAQs and release notes aimed at players. It drafts; it never publishes.
 tools: Read, Grep, Glob, Write, Edit, WebSearch, WebFetch
 ---
 

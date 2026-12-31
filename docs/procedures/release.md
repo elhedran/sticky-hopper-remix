@@ -11,6 +11,7 @@ stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
   - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 17}
+  - {by: "human:elhedran", at: 2026-12-31T06:27:00Z, pr: 46}
 ---
 
 # Release
@@ -40,8 +41,9 @@ Releasing to users is always at the "ask first" level.
    Practise these steps once before the first release.
 4. **Get approval** from the person in the [role table](../framework/roles.md#who-decides), as a
    comment on the release ticket.
-5. **Release.** The product owner publishes the draft on GitHub, then the same file on Modrinth and
-   CurseForge. An agent never presses publish.
+5. **Release.** The product owner publishes the draft on GitHub. If the mod has a CurseForge page,
+   the same file goes there too. We [don't publish on Modrinth](../records/decisions/D-0048-no-modrinth.md).
+   An agent never presses publish.
 6. **Check that it works** for users: download the file from each site and load it in a test world,
    on plain Fabric and with Lithium. Watch for problem reports for a week. If it doesn't work, undo
    it and follow [incidents](incidents.md).

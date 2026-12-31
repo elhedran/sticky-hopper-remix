@@ -11,6 +11,7 @@ stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
   - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 17}
+  - {by: "human:elhedran", at: 2026-12-31T06:43:00Z, pr: 54}
 ---
 
 # Workflow
@@ -77,7 +78,7 @@ If a pull request fits more than one row, a person checks it.
 - If no test can prove a criterion, such as how something looks, the pull request says so. A person
   checks it at the [release](release.md).
 - If a pull request changes or removes a test that already exists, it says which one and why.
-- Until both checks are required on `main`, a person approves code too.
+- Until both checks are required on `main`, Claude merges code only after seeing both pass.
 
 ## Hand over
 

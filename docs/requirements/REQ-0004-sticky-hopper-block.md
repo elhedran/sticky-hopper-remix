@@ -13,6 +13,7 @@ stale_after: "2027-06-30T00:00:00Z"
 verified:
   - {by: "human:elhedran", at: 2026-12-30T11:31:00Z, pr: 14}
   - {by: "human:elhedran", at: 2026-12-30T15:16:00Z, pr: 30}
+  - {by: "human:elhedran", at: 2026-12-31T06:43:00Z, pr: 52}
 ---
 
 # Goal
@@ -26,7 +27,7 @@ minecart below. In every other way it is a normal hopper.
 
 - No sticky hopper minecart. Hopper minecarts never push items, so the rule would do nothing there,
   and a different rule would make "sticky" mean two things. Other sticky blocks are parked.
-- No Paper version, and no Minecraft version other than the one below.
+- No Paper version, and no Minecraft version before 26.4.1.
 - It doesn't stop anything else from taking the last item. The rule is only about what it pushes.
 - No special handling for unstackable items, and no limit of one slot for each item.
 - No way to turn it back into a normal hopper, just as a sticky piston can't be turned back.
@@ -71,8 +72,8 @@ minecart below. In every other way it is a normal hopper.
 
 **Where it works**
 
-- **AC-16:** It runs on Fabric, on the newest Minecraft Java release when building starts: 26.4.1 on
-  30 December 2026.
+- **AC-16:** It runs on Fabric, on Minecraft Java 26.4.1 or later. We test it on 26.4.1. Later versions can
+  load it, but we don't promise it works on them until we have tested them.
 - **AC-17:** Every check above passes on plain Fabric and with Lithium, in single player and on a server.
 
 # Rules and risks
