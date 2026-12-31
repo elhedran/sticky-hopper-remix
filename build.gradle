@@ -61,9 +61,10 @@ processResources {
 }
 
 jar {
+	def name = project.name
 	from('LICENSE') {
 		// Named after the mod, so it can't clash with another mod's.
-		rename { "${it}_${project.name}" }
+		rename { "${it}_${name}" }
 	}
 }
 
