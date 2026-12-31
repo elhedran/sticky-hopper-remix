@@ -38,9 +38,10 @@ every requirement, and approves each release. Whether that is enough is for Modr
 [conventions](../../standards/conventions.md) let a person approve art that AI drew, which may not be
 enough for Modrinth either.
 
-For CurseForge, we found only a rule that AI pictures which could mislead need a notice.
+CurseForge's own policies, which we have read, don't ban mods made with AI. AI pictures that could
+mislead need a notice.
 
-**Nobody on the team has read the rules themselves.** Claude's machine can't open those pages. They are
+**Nobody on the team has read Modrinth's rules themselves.** Claude's machine can't open those pages. They are
 the [content rules](https://modrinth.com/legal/rules) and
 [how to disclose AI](https://support.modrinth.com/en/articles/16551575-disclosure-and-usage-of-ai).
 
@@ -55,7 +56,7 @@ Whichever we chose, the store pages say openly that AI wrote the code.
 
 # Response
 
-On 31 December 2026 elhedran chose option 2: leave Modrinth out.
+On 31 December 2026 elhedran chose option 2: leave Modrinth out. CurseForge is optional.
 
 # Proof it's closed
 
