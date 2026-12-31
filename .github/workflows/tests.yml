@@ -40,6 +40,12 @@ jobs:
         with:
           name: ${{ matrix.report }}
           path: build/gametest-report.xml
+      # The mod itself, for a person to download and try.
+      - uses: actions/upload-artifact@v7
+        if: matrix.report == 'plain-fabric'
+        with:
+          name: mod-file
+          path: build/libs/*.jar
       # Single player, in the real game. Its virtual screen only offers the window Minecraft wants through EGL.
       - run: sudo apt-get update -q && sudo apt-get install -y -q xvfb libegl1 libgl1-mesa-dri
       - run: xvfb-run -a -s "-screen 0 1280x1024x24" ./gradlew runClientGameTest ${{ matrix.args }}
@@ -63,6 +69,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/download-artifact@v8
         with:
+          pattern: "{plain-fabric,with-lithium}"
           path: reports
       - run: node .github/scripts/check-evidence.mjs
         env:
