@@ -1,0 +1,7 @@
+{
+	"pack": {
+		"description": { "translate": "resourcePack.sticky_hopper_remix.slime_128.description" },
+		"min_format": 104,
+		"max_format": 9999
+	}
+}

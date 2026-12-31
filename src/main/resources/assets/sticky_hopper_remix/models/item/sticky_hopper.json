@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/hopper",
+	"textures": {
+		"layer1": "sticky_hopper_remix:item/sticky_hopper"
+	}
+}

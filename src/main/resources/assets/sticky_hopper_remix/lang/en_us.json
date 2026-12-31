@@ -1,3 +1,9 @@
 {
-	"block.sticky_hopper_remix.sticky_hopper": "Sticky Hopper"
+	"block.sticky_hopper_remix.sticky_hopper": "Sticky Hopper",
+	"resourcePack.sticky_hopper_remix.slime_32.name": "Sticky Hopper slime, 32 pixels",
+	"resourcePack.sticky_hopper_remix.slime_32.description": "2 times the usual detail",
+	"resourcePack.sticky_hopper_remix.slime_64.name": "Sticky Hopper slime, 64 pixels",
+	"resourcePack.sticky_hopper_remix.slime_64.description": "4 times the usual detail",
+	"resourcePack.sticky_hopper_remix.slime_128.name": "Sticky Hopper slime, 128 pixels",
+	"resourcePack.sticky_hopper_remix.slime_128.description": "8 times the usual detail"
 }

@@ -19,6 +19,27 @@ repositories {
 	}
 }
 
+sourceSets {
+	// Turns the SVG art into textures while building. None of it goes in the mod.
+	art
+}
+
+def textures = layout.buildDirectory.dir('generated/art')
+def renderArt = tasks.register('renderArt', JavaExec) {
+	def drawings = layout.projectDirectory.dir('art/textures')
+	def preview = layout.buildDirectory.file('art-preview.png')
+	group = 'build'
+	description = 'Makes the textures, at every size, from the SVG files in art/textures. See build/art-preview.png.'
+	inputs.dir(drawings).withPathSensitivity(PathSensitivity.RELATIVE)
+	outputs.dir(textures)
+	outputs.file(preview)
+	classpath = sourceSets.art.runtimeClasspath
+	mainClass = 'io.github.elhedran.stickyhopperremix.art.RenderArt'
+	systemProperty 'java.awt.headless', 'true'
+	args drawings.asFile.path, textures.get().asFile.path, preview.get().asFile.path
+}
+sourceSets.main.resources.srcDir(files(textures).builtBy(renderArt))
+
 fabricApi {
 	configureTests {
 		createSourceSet = true
@@ -46,6 +67,10 @@ dependencies {
 	minecraft "com.mojang:minecraft:${minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+
+	artImplementation "com.github.weisj:jsvg:${jsvg_version}"
+	gametestImplementation sourceSets.art.output
+	gametestRuntimeOnly "com.github.weisj:jsvg:${jsvg_version}"
 
 	if (withLithium) {
 		gametestRuntimeOnly "maven.modrinth:lithium:${lithium_version}"
