@@ -12,6 +12,7 @@ verified:
   - {by: "human:elhedran", at: 2026-12-30T11:10:00Z, pr: 1}
   - {by: "human:elhedran", at: 2026-12-30T12:42:00Z, pr: 17}
   - {by: "human:elhedran", at: 2026-12-31T06:27:00Z, pr: 46}
+  - {by: "human:elhedran", at: 2026-12-31T06:54:00Z, pr: 0}
 ---
 
 # Release
@@ -47,3 +48,18 @@ Releasing to users is always at the "ask first" level.
 6. **Check that it works** for users: download the file from each site and load it in a test world,
    on plain Fabric and with Lithium. Watch for problem reports for a week. If it doesn't work, undo
    it and follow [incidents](incidents.md).
+
+## Preview releases
+
+A preview lets people try the mod before a full release. Its version ends in `-pre1`, `-pre2` and so
+on, and it is marked as a pre-release on GitHub. It goes only on GitHub.
+
+It follows the steps above, with these differences:
+
+- The notes start by saying it is a preview, what isn't finished, and to use a test world.
+- Placeholder art is fine, if the notes say so.
+- Whatever must be done "before the first release" can wait for the first full release. That includes
+  risks, practising how to undo a release, and the leader review. The notes name any open risk that
+  could affect players.
+- Step 6 needs no week of watching. Problems people report are fixed in the next preview or the full
+  release.
