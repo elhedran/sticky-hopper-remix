@@ -8,8 +8,12 @@
 		"fabric-gametest": [
 			"io.github.elhedran.stickyhopperremix.test.PlatformTest",
 			"io.github.elhedran.stickyhopperremix.test.PushTest",
-			"io.github.elhedran.stickyhopperremix.test.BlockTest"
+			"io.github.elhedran.stickyhopperremix.test.BlockTest",
+			"io.github.elhedran.stickyhopperremix.test.ArtTest"
 		],
-		"fabric-client-gametest": ["io.github.elhedran.stickyhopperremix.test.SinglePlayerTest"]
+		"fabric-client-gametest": [
+			"io.github.elhedran.stickyhopperremix.test.SinglePlayerTest",
+			"io.github.elhedran.stickyhopperremix.test.SlimeArtTest"
+		]
 	}
 }

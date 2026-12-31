@@ -1,6 +1,6 @@
 {
 	"model": {
 		"type": "minecraft:model",
-		"model": "sticky_hopper_remix:block/sticky_hopper"
+		"model": "sticky_hopper_remix:item/sticky_hopper"
 	}
 }

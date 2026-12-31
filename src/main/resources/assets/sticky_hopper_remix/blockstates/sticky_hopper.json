@@ -1,22 +1,27 @@
 {
-	"variants": {
-		"facing=down": {
-			"model": "sticky_hopper_remix:block/sticky_hopper"
+	"multipart": [
+		{
+			"when": { "facing": "down" },
+			"apply": { "model": "minecraft:block/hopper" }
 		},
-		"facing=east": {
-			"model": "sticky_hopper_remix:block/sticky_hopper_side",
-			"y": 90
+		{
+			"when": { "facing": "north" },
+			"apply": { "model": "minecraft:block/hopper_side" }
 		},
-		"facing=north": {
-			"model": "sticky_hopper_remix:block/sticky_hopper_side"
+		{
+			"when": { "facing": "east" },
+			"apply": { "model": "minecraft:block/hopper_side", "y": 90 }
 		},
-		"facing=south": {
-			"model": "sticky_hopper_remix:block/sticky_hopper_side",
-			"y": 180
+		{
+			"when": { "facing": "south" },
+			"apply": { "model": "minecraft:block/hopper_side", "y": 180 }
 		},
-		"facing=west": {
-			"model": "sticky_hopper_remix:block/sticky_hopper_side",
-			"y": 270
+		{
+			"when": { "facing": "west" },
+			"apply": { "model": "minecraft:block/hopper_side", "y": 270 }
+		},
+		{
+			"apply": { "model": "sticky_hopper_remix:block/sticky_hopper_slime" }
 		}
-	}
+	]
 }

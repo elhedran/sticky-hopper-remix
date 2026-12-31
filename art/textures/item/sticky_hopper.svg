@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="16" height="16" viewBox="0 0 16 16">
+  <title>Slime on the sticky hopper item</title>
+  <desc>One unit is one pixel of the 16 pixel texture. It lies over the game's own hopper item, whose rim is 2 to 7 units down. A layer with the id from-32 is left out of textures smaller than 32 pixels.</desc>
+  <g id="slime" inkscape:groupmode="layer" inkscape:label="every size: slime">
+    <path id="outline-1" fill="#3f8432" fill-rule="evenodd" d="M8 1.3C11 1.3 13 1.8 14.2 3C15.3 4 15.2 5.2 14.5 5.9C14 6.5 13.9 7.5 14 8.6C14.1 9.8 13.6 10.5 13 10.5C12.3 10.5 11.9 9.8 12 8.700 C12.1 7.9 12 7.4 11.5 7.4C11 7.4 10.9 7.8 10.9 8.2C10.8 8.9 10 8.9 10 8.2C10 7.7 9.5 7.5 9.1 7.6C8.7 7.7 8.6 8.5 8.7 9.5C8.9 10.9 8.7 12 7.5 12 C6.3 12 6 10.9 6.2 9.5C6.3 8.4 6 7.6 5.5 7.5C5 7.4 4.9 8 5 8.5C5 9.1 4.9 9.1 4.5 9.1C4.1 9.1 4 9 4 8.3C4 7.7 3.9 7.3 3.5 7.2C3 7.1 2.9 7.5 3 8.1C3.1 8.9 2.7 9.2 2.4 9.200 C1.9 9.2 1.7 8.7 1.8 7.9C1.9 7 1.9 6.5 1.4 5.9C.7 5.1 .8 3.9 1.8 3C3 1.8 5 1.3 8 1.3Z M8 3.2C5.5 3.2 4 3.5 4 4.4C4 5.4 5.5 5.9 8 5.9C10.5 5.9 12 5.4 12 4.4C12 3.5 10.5 3.2 8 3.2Z"/>
+    <path id="body-1" fill="#69bb4d" fill-rule="evenodd" d="M7.55 2.6C9.96 2.6 11.44 2.88 11.54 3.7C11.84 3.88 12 4.11 12 4.4C12 5.4 10.5 5.9 8 5.9C5.7 5.9 4.25 5.48 4.03 4.63C4.02 4.62 4.01 4.62 4 4.61L4 3.11C4.62 2.74 5.86 2.6 7.55 2.6ZM8 1.3C5 1.3 3 1.8 1.8 3C0.8 3.9 0.7 5.1 1.4 5.9C1.9 6.5 1.9 7 1.8 7.9C1.77 8.16 1.77 8.39 1.8 8.58C1.85 8.59 1.9 8.6 1.95 8.6C2.25 8.6 2.65 8.3 2.55 7.5C2.46 6.96 2.53 6.58 2.91 6.58C2.95 6.58 3 6.59 3.05 6.6C3.33 6.67 3.46 6.88 3.52 7.2C3.9 7.31 4 7.71 4 8.3C4 8.37 4 8.44 4 8.5C4.02 8.5 4.03 8.5 4.05 8.5C4.45 8.5 4.55 8.5 4.55 7.9C4.46 7.44 4.54 6.89 4.94 6.89C4.98 6.89 5.01 6.89 5.05 6.9C5.3 6.95 5.51 7.18 5.63 7.54C6.05 7.75 6.29 8.5 6.2 9.5C6.11 10.16 6.12 10.75 6.29 11.19C6.49 11.33 6.74 11.4 7.05 11.4C8.25 11.4 8.45 10.3 8.25 8.9C8.15 7.9 8.25 7.1 8.65 7C8.72 6.98 8.79 6.98 8.86 6.98C9.2 6.98 9.55 7.18 9.55 7.6C9.55 7.6 9.55 7.61 9.55 7.61C9.78 7.68 9.97 7.85 10 8.12C10.2 8.11 10.4 7.93 10.45 7.6C10.45 7.2 10.55 6.8 11.05 6.8C11.38 6.8 11.54 7.02 11.58 7.4C12.01 7.45 12.09 7.94 12 8.7C11.96 9.13 12 9.49 12.1 9.78C12.23 9.86 12.38 9.9 12.55 9.9C13.15 9.9 13.65 9.2 13.55 8C13.45 6.94 13.54 5.97 14 5.37C14.61 4.9 14.82 4.12 14.4 3.2L14.37 3.2C14.36 3.18 14.35 3.15 14.33 3.13C14.29 3.09 14.25 3.04 14.2 3C13 1.8 11 1.3 8 1.3Z"/>
+  </g>
+  <g id="shine" inkscape:groupmode="layer" inkscape:label="every size: light and shine">
+    <path id="light-1" fill="#94dc72" d="M8 1.3C11 1.3 13.2 1.8 14.3 3C14.6 3.3 14.3 3.5 14 3.3C12.5 2.3 10.5 2.1 8 2.1C5.5 2.1 3.5 2.3 2.3 3.5C2 4 1.9 4.7 1.3 4.5C.9 4 1.2 3.5 1.8 3C3 1.8 5 1.3 8 1.3Z"/>
+    <path id="light-2" fill="#94dc72" d="M3.5 5.4C5 6 6.5 6.1 8 6.1C9.5 6.1 11 6 12.5 5.4C12.8 6 12.5 6.3 11.5 6.6C9.5 7.05 6.5 7.05 4.5 6.6C3.5 6.3 3.2 6 3.5 5.4Z"/>
+    <path id="shine-1" fill="#c9f5a8" d="M3 2.2C3.6 1.9 4.8 1.9 5 2.2C5 2.7 4.3 2.7 3.7 3C3.3 3.2 3 3.1 3 2.8Z"/>
+    <path id="shine-2" fill="#c9f5a8" d="M6.9 7.1C7.3 6.9 7.9 7 7.9 7.5C7.9 8.1 7.7 9 7.5 9C7 9 6.8 7.5 6.9 7.1Z"/>
+    <path id="shine-3" fill="#c9f5a8" d="M12.3 6.1C12.7 5.9 13.1 6 13 6.5C13 6.9 12.8 7 12.5 7C12.1 7 12 6.3 12.3 6.1Z"/>
+  </g>
+  <g id="from-32" inkscape:groupmode="layer" inkscape:label="from 32 pixels: bubbles and small shine">
+    <path id="small-shine-1" fill="#c9f5a8" d="M6.7 10C6.9 9.8 7.2 10 7.1 10.4C7.1 10.8 6.8 11 6.65 10.8C6.5 10.6 6.5 10.2 6.7 10Z"/>
+    <path id="small-shine-2" fill="#c9f5a8" d="M12.5 8.5C12.7 8.3 12.95 8.5 12.9 8.9C12.85 9.2 12.6 9.3 12.45 9.1C12.35 8.9 12.35 8.6 12.5 8.5Z"/>
+    <path id="small-shine-3" fill="#c9f5a8" d="M2.1 7.3C2.3 7.2 2.45 7.4 2.4 7.8C2.35 8.1 2.2 8.2 2.05 8C2 7.8 2 7.4 2.1 7.3Z"/>
+    <circle id="bubble-1" fill="#4c9a3a" cx="9.7" cy="2.6" r=".36"/>
+    <circle id="bubble-2" fill="#4c9a3a" cx="2.7" cy="5" r=".36"/>
+    <circle id="bubble-3" fill="#4c9a3a" cx="8.05" cy="9.7" r=".34"/>
+  </g>
+  <g id="from-64" inkscape:groupmode="layer" inkscape:label="from 64 pixels: lit bubbles and sparkles">
+    <path id="bright-glow-1" fill="#8fdc6c" d="M6.7 11.2C7.1 11.7 7.9 11.7 8.35 11C8 11.9 7 12 6.7 11.2Z"/>
+    <path id="bright-glow-2" fill="#8fdc6c" d="M12.5 9.7C12.8 10.1 13.3 10.1 13.65 9.5C13.5 10.3 12.7 10.5 12.5 9.7Z"/>
+    <circle id="bubble-light-1" fill="#a9e889" cx="9.65" cy="2.55" r=".22"/>
+    <circle id="bubble-light-2" fill="#a9e889" cx="2.65" cy="4.95" r=".22"/>
+    <circle id="bubble-light-3" fill="#a9e889" cx="8" cy="9.65" r=".2"/>
+    <circle id="sparkle-1" fill="#e9ffd8" cx="3.6" cy="2.5" r=".17"/>
+    <circle id="sparkle-2" fill="#e9ffd8" cx="7.35" cy="7.4" r=".17"/>
+    <circle id="sparkle-3" fill="#e9ffd8" cx="12.6" cy="6.4" r=".14"/>
+  </g>
+  <g id="from-128" inkscape:groupmode="layer" inkscape:label="from 128 pixels: fine lines and tiny bubbles">
+    <path id="fine-light-1" fill="none" stroke="#c9f5a8" stroke-width=".12" stroke-linecap="round" d="M6 1.65C7.5 1.5 9.5 1.55 11 1.85"/>
+    <path id="fine-light-2" fill="none" stroke="#c9f5a8" stroke-width=".12" stroke-linecap="round" d="M5 6.3C6.5 6.5 9.5 6.5 11 6.3"/>
+    <path id="fine-shadow-1" fill="none" stroke="#2f6e2a" stroke-width=".13" stroke-linecap="round" d="M4.1 4.7C4.5 5.6 6 5.83 8 5.83C10 5.83 11.5 5.6 11.9 4.7"/>
+    <circle id="tiny-bubble-1" fill="#4c9a3a" cx="6.3" cy="2.7" r=".18"/>
+    <circle id="tiny-bubble-2" fill="#4c9a3a" cx="12.6" cy="3" r=".18"/>
+    <circle id="tiny-bubble-3" fill="#4c9a3a" cx="13.3" cy="4.7" r=".19"/>
+    <circle id="tiny-bubble-4" fill="#4c9a3a" cx="7.4" cy="11.2" r=".18"/>
+    <circle id="tiny-bubble-5" fill="#4c9a3a" cx="13.25" cy="7.7" r=".18"/>
+    <circle id="tiny-bubble-6" fill="#4c9a3a" cx="4.9" cy="7" r=".17"/>
+    <circle id="tiny-bubble-7" fill="#4c9a3a" cx="10" cy="6.95" r=".17"/>
+    <circle id="tiny-bubble-light-1" fill="#c9f5a8" cx="6.26" cy="2.66" r=".1"/>
+    <circle id="tiny-bubble-light-2" fill="#c9f5a8" cx="12.56" cy="2.96" r=".1"/>
+    <circle id="tiny-bubble-light-3" fill="#c9f5a8" cx="13.26" cy="4.66" r=".1"/>
+    <circle id="tiny-bubble-light-4" fill="#c9f5a8" cx="7.36" cy="11.16" r=".1"/>
+    <circle id="tiny-bubble-light-5" fill="#c9f5a8" cx="13.21" cy="7.66" r=".1"/>
+    <circle id="tiny-bubble-light-6" fill="#c9f5a8" cx="4.86" cy="6.96" r=".09"/>
+    <circle id="tiny-bubble-light-7" fill="#c9f5a8" cx="9.96" cy="6.91" r=".09"/>
+  </g>
+</svg>
