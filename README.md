@@ -45,6 +45,12 @@ This one plays the mod in a real single player world, so it opens a game window:
 
 Each test starts its name with the acceptance criterion it proves, such as `ac16`.
 
+## Licence
+
+[CC0 1.0](LICENSE): use, change and share it however you like, without asking. The
+[licence decision](docs/records/decisions/D-0006-cc0-licence.md) says why. Minecraft's own art and code
+aren't ours to give, and none of them are in this repository.
+
 ## Credit
 
 The idea comes from the original [Sticky Hopper](https://github.com/SoGCuicui/Sticky-Hopper) mod by

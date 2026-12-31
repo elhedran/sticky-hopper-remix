@@ -60,6 +60,13 @@ processResources {
 	}
 }
 
+jar {
+	from('LICENSE') {
+		// Named after the mod, so it can't clash with another mod's.
+		rename { "${it}_${project.name}" }
+	}
+}
+
 tasks.withType(JavaCompile).configureEach {
 	options.release = 25
 }
